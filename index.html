@@ -45,19 +45,19 @@ button.ghost{background:transparent;color:var(--violet);box-shadow:inset 0 0 0 2
 .env.open .letter{transform:translateY(-62%)}
 .intro-txt{text-align:center;color:#fff;margin-top:34px}
 .intro-txt p{font:22px "Patrick Hand",cursive;margin:0 0 18px;opacity:.9}
+.introsong{margin-top:22px}.introsong label{display:inline-block;color:#ffd98a;font-size:15px;cursor:pointer;padding:10px 14px;border-radius:999px;border:1px dashed #ffd98a88}.introsong label:hover{background:#ffffff14}
 
 /* hero */
 .hero{background:var(--deep);color:#fff;position:relative;overflow:hidden;min-height:88vh;display:grid;align-items:center}
-.hero h1{color:#fff;font-size:clamp(52px,10vw,112px)}
+.hero h1{color:#fff;font-size:clamp(48px,7vw,96px)}
 .hero h1 span{color:var(--gold)}
 .hero .lead{color:#d9d0ff;font-size:clamp(17px,2vw,20px)}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px;max-width:760px}
-.stat{background:#ffffff14;border:1px solid #ffffff22;border-radius:18px;padding:16px 18px}
+.stat{background:#ffffff14;border:1px solid #ffffff22;border-radius:18px;padding:14px 14px}
 .stat b{display:block;font:800 clamp(30px,5vw,44px)/1 "Be Vietnam Pro";color:var(--gold)}
 .stat small{color:#d9d0ff;font-size:14px}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .hero .ghost{color:#fff;box-shadow:inset 0 0 0 2px #ffffff88}
-.board{position:absolute;right:-40px;bottom:-30px;width:min(46vw,520px);opacity:.95;pointer-events:none}
 
 /* notebook weeks */
 .weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:28px}
@@ -117,7 +117,99 @@ footer{text-align:center;padding:26px 16px 40px;color:var(--soft);font-size:14px
 #music.on{animation:pulse 1.6s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 10px #b9a2ff33}}
 
-@media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.board{opacity:.25;width:80vw}.jarwrap{grid-template-columns:minmax(0,1fr)}#jar{max-width:230px}}
+/* photos */
+.herogrid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,60px);align-items:center}
+.herophotos{position:relative;min-height:clamp(300px,36vw,460px)}
+.pola{margin:0;background:#fffdf6;padding:12px 12px 0;border-radius:4px;box-shadow:0 22px 50px #0007;cursor:zoom-in}
+.pola img{display:block;width:100%;height:auto;border-radius:2px}
+.pola figcaption{font:21px/1.3 "Patrick Hand",cursive;color:#4b2fa8;text-align:center;padding:10px 6px 14px}
+.herophotos .back{position:absolute;width:52%;right:0;top:0;transform:rotate(7deg);opacity:.95}
+.herophotos .back img{aspect-ratio:1;object-fit:cover}
+.herophotos .front{position:absolute;width:86%;left:0;bottom:0;transform:rotate(-3deg);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:rotate(-2deg) translateY(-8px)}}
+.tape{position:absolute;left:50%;top:-14px;width:110px;height:30px;margin-left:-55px;background:#ffc94dcc;transform:rotate(-4deg);box-shadow:0 2px 4px #0002}
+.albumband{background:light-dark(#fbf7ff,#1a1236)}
+.agroup{margin-top:clamp(36px,5vw,60px)}
+.agroup h3{font:700 clamp(28px,3.6vw,38px)/1.15 "Dancing Script",cursive;color:var(--coral);margin:0 0 4px}
+.agroup .sub{color:var(--soft);margin:0 0 22px;max-width:62ch}
+.grid{columns:3 260px;column-gap:24px}
+.grid .pola{break-inside:avoid;margin:0 0 26px;position:relative;transform:rotate(var(--r));transition:transform .35s,box-shadow .35s;padding:10px 10px 0}
+.grid .pola:hover{transform:rotate(0) scale(1.03);box-shadow:0 26px 50px #2d1b7355;z-index:2}
+.grid .pola figcaption{font-size:19px}
+.grid .pola .tape{width:80px;margin-left:-40px;top:-12px;background:var(--tc)}
+.bigphoto{margin:0 auto 36px;max-width:980px;background:#fffdf6;padding:14px 14px 0;border-radius:6px;box-shadow:0 30px 60px #2d1b7340;transform:rotate(-1deg);cursor:zoom-in}
+.bigphoto img{display:block;width:100%;height:auto}
+.bigphoto figcaption{font:22px "Patrick Hand",cursive;color:#4b2fa8;padding:12px 0 16px}
+#lb{position:fixed;inset:0;z-index:70;background:#120a2ef2;display:grid;place-items:center;padding:56px 16px 70px}
+#lb[hidden]{display:none}
+#lb figure{margin:0;max-width:min(1100px,100%);text-align:center}
+#lb img{max-width:100%;max-height:calc(100vh - 170px);border:10px solid #fffdf6;border-bottom-width:10px;border-radius:4px;box-shadow:0 30px 80px #000a;animation:pop .45s}
+#lb figcaption{font:24px/1.35 "Patrick Hand",cursive;color:#fff;margin-top:14px}
+#lb .lbx{position:absolute;top:14px;right:14px;width:48px;height:48px;padding:0;background:#ffffff22;box-shadow:none;font-size:20px}
+#lb .lbn{position:absolute;top:50%;width:52px;height:52px;padding:0;margin-top:-26px;background:#ffffff22;box-shadow:none;font-size:32px;line-height:1}
+#lb .prev{left:12px}#lb .next{right:12px}
+#lb .lbplay{position:absolute;bottom:16px;left:50%;transform:translateX(-50%)}
+#lb .lbcount{position:absolute;top:24px;left:20px;color:#d9d0ff;font-size:14px}
+@media(max-width:700px){.herogrid{grid-template-columns:minmax(0,1fr)}.herophotos{min-height:clamp(260px,78vw,380px)}#lb .lbn{top:auto;bottom:14px;margin:0}#lb .lbplay{bottom:16px}}
+
+.coha{background:linear-gradient(180deg,var(--bg),light-dark(#fff1e6,#2a1530))}
+.cohagrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,70px);align-items:center}
+.cohaphotos{position:relative;min-height:clamp(400px,50vw,640px)}
+.cohaphotos .pola{position:absolute;width:56%}
+.cohaphotos .a{left:0;top:0;transform:rotate(-5deg)}
+.cohaphotos .b{right:0;bottom:0;transform:rotate(4deg)}
+.cohaphotos img{aspect-ratio:1;object-fit:cover}
+.cohaletter{background:var(--paper) repeating-linear-gradient(var(--paper) 0 35px,var(--line) 35px 36px);background-position:0 18px;padding:30px clamp(22px,4vw,46px) 30px;border-radius:10px;box-shadow:0 24px 50px #ff6f6130;border-top:6px solid #ff8a3d}
+.cohaletter .kick{color:#ff8a3d;font-weight:600;font-size:15px;margin:0}
+.cohaletter h2{margin:.1em 0 .5em}
+.cohaletter p{font:20px/36px "Patrick Hand",cursive;color:var(--violet);margin:0 0 18px}
+.cohaletter .kick{font:600 15px "Be Vietnam Pro"}
+.cohaletter .sign{text-align:right;font:700 28px/1.25 "Dancing Script",cursive;color:var(--coral)}
+.cohaletter #flower{background:#ff8a3d;box-shadow:0 6px 0 #c9621f}
+@media(max-width:760px){.cohagrid{grid-template-columns:minmax(0,1fr)}.cohaphotos{min-height:clamp(340px,110vw,520px)}}
+
+.songband{background:var(--deep);color:#fff}
+.songcard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.songcard h2{color:#fff;font-size:clamp(40px,6vw,64px);margin:0}
+.songcard .kick{color:var(--gold);font-weight:600;margin:0 0 4px}
+.songcard .by{color:#d9d0ff;margin:4px 0 14px}
+.songcard .lead{color:#d9d0ff}
+.disc{width:clamp(160px,22vw,260px);aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#1a1238 0 3px,#2b1f55 3px 5px);box-shadow:0 20px 50px #0008,inset 0 0 0 2px #ffffff22;display:grid;place-items:center;animation:spin 8s linear infinite}
+.disc span{width:36%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#1a1238 0 9%,var(--coral) 10% 60%,var(--gold) 61%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.songbtns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btnlink{display:inline-flex;align-items:center;min-height:44px;padding:10px 22px;border-radius:999px;background:var(--coral);color:#fff;text-decoration:none;font:600 16px "Be Vietnam Pro";box-shadow:0 6px 0 #c94b40;cursor:pointer}
+.btnlink:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.ghostlink{background:var(--gold);color:#2d1b73;box-shadow:0 6px 0 #c99a2a}
+.songband .ghost{color:#fff;box-shadow:inset 0 0 0 2px #ffffff88}
+.songband .hint{color:#b9aee6;font-size:14px;margin:16px 0 0}
+@media(max-width:700px){.songcard{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.songbtns{justify-content:center}}
+
+.nametools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:8px 0 26px}
+.nametools input{flex:1 1 260px;max-width:420px;min-height:48px;border-radius:999px;border:0;padding:10px 20px;font:16px "Be Vietnam Pro";background:#fffdf6;color:#2d1b73}
+.nametools input:focus{outline:3px solid var(--gold)}
+.nametools span{color:#d9d0ff;font-size:14px}
+.names{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:14px}
+.tag{position:relative;display:flex;align-items:center;gap:10px;text-align:left;background:#fffdf6;color:#2d1b73;border-radius:6px 14px 14px 6px;padding:12px 14px 12px 12px;min-height:56px;font:20px/1.2 "Patrick Hand",cursive;box-shadow:0 5px 0 var(--tc);transform:rotate(var(--r));transition:transform .2s}
+.tag:hover{transform:rotate(0) translateY(-3px);box-shadow:0 8px 0 var(--tc)}
+.tag:active{transform:translateY(3px);box-shadow:0 2px 0 var(--tc)}
+.tag .no{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--tc);font:700 13px "Be Vietnam Pro";color:#2d1b73}
+.tag.seen{background:#ffe9e4}.tag.seen::after{content:"♥";position:absolute;right:10px;top:6px;color:var(--coral);font-size:14px}
+.empty{color:#d9d0ff}
+#nm{position:fixed;inset:0;z-index:70;background:#120a2ee6;display:grid;place-items:center;padding:16px}
+#nm[hidden]{display:none}
+.nmcard{position:relative;width:min(620px,100%);background:#fffdf6 repeating-linear-gradient(#fffdf6 0 35px,#c9d6f2 35px 36px);background-position:0 22px;border-radius:12px;padding:34px clamp(22px,5vw,48px) 26px;box-shadow:0 30px 80px #000a;border-top:8px solid var(--coral)}
+.nmcard.pop{animation:pop .5s}
+.nmto{margin:0;color:var(--coral);font:600 15px "Be Vietnam Pro"}
+.nmcard h3{margin:2px 0 12px;font:700 clamp(36px,6vw,54px)/1.1 "Dancing Script",cursive;color:#4b2fa8}
+.nmwish{font:24px/36px "Patrick Hand",cursive;color:#2d1b73;margin:0 0 10px}
+.nmcommon{font:20px/36px "Patrick Hand",cursive;color:#5b4f86;margin:0}
+.nmsign{text-align:right;font:700 26px/1.25 "Dancing Script",cursive;color:var(--coral);margin:14px 0 18px}
+.nmnav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.nmcard .ghost{color:#4b2fa8;box-shadow:inset 0 0 0 2px #4b2fa8}
+.nmx{position:absolute;top:10px;right:10px;width:44px;height:44px;padding:0;background:#4b2fa822;color:#4b2fa8;box-shadow:none}
+
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.jarwrap{grid-template-columns:minmax(0,1fr)}#jar{max-width:230px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -135,15 +227,26 @@ footer{text-align:center;padding:26px 16px 40px;color:var(--soft);font-size:14px
     <div class="intro-txt">
       <p>Thầy cô có một lá thư nhỏ dành cho cả lớp…</p>
       <button id="openBtn">Mở thư ra nhé</button>
+      <div class="introsong"><label for="songFile2" id="introSongLbl">♫ Chọn nhạc nền “Cảm Ơn Người Đã Thức Cùng Tôi” (file .mp3 trên máy)</label><input type="file" id="songFile2" accept="audio/*" hidden></div>
     </div>
   </div>
+</div>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh" hidden>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lbx" id="lbClose" aria-label="Đóng">✕</button>
+  <button class="lbn prev" id="lbPrev" aria-label="Ảnh trước">‹</button>
+  <button class="lbn next" id="lbNext" aria-label="Ảnh sau">›</button>
+  <button class="lbplay" id="lbPlay">Tự chạy</button>
+  <span class="lbcount" id="lbCount"></span>
 </div>
 
 <canvas id="fx"></canvas>
 <button id="music" aria-label="Bật hoặc tắt nhạc nền" title="Nhạc hộp nhẹ nhàng"><svg viewBox="0 0 24 24"><path d="M9 18.5a3 3 0 1 1-2-2.83V5l12-2v12.5a3 3 0 1 1-2-2.83V7.1l-8 1.4z"/></svg></button>
 
 <header class="band hero">
-  <div class="wrap" style="position:relative;z-index:1">
+  <div class="wrap herogrid">
+   <div>
     <h1>11A2 ơi,<br>cảm ơn vì <span>5 tuần</span> này</h1>
     <p class="lead">Ngày 02/11, cô Yến Nhi và thầy Minh Đức bước vào lớp với một cuốn sổ trắng tinh và hai trái tim hồi hộp. Hôm nay, cuốn sổ ấy đã kín chữ — toàn là tên các em, tiếng cười của các em, và những điều thầy cô sẽ mang theo rất lâu.</p>
     <div class="stats">
@@ -156,19 +259,12 @@ footer{text-align:center;padding:26px 16px 40px;color:var(--soft);font-size:14px
       <button onclick="document.getElementById('hanhtrinh').scrollIntoView()">Cùng nhìn lại nhé</button>
       <button class="ghost" onclick="document.getElementById('thu').scrollIntoView()">Đọc thư của thầy cô</button>
     </div>
+   </div>
+   <div class="herophotos" aria-hidden="false">
+    <figure class="pola back"><img src="img/ba-thay-co.jpg" alt="Cô Thu Hà cùng hai giáo viên thực tập" width="1474" height="1500"><figcaption>ba thầy cô ♡</figcaption></figure>
+    <figure class="pola front" data-g="lop-sankhau-1"><span class="tape"></span><img src="img/lop-sankhau-1.jpg" alt="Lớp 11A2 trên sân khấu ngày 20/11" width="1500" height="1000"><figcaption>11A2 ngày 20/11 — đông đủ, rạng rỡ</figcaption></figure>
+   </div>
   </div>
-  <svg class="board" viewBox="0 0 520 420" aria-hidden="true">
-    <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f2a8f"/><stop offset="1" stop-color="#25165f"/></linearGradient></defs>
-    <rect x="40" y="40" width="440" height="270" rx="14" fill="#8a5a2b"/>
-    <rect x="56" y="56" width="408" height="238" rx="8" fill="url(#g1)"/>
-    <text x="260" y="140" text-anchor="middle" fill="#fff" font-family="Dancing Script" font-size="46" font-weight="700">Hẹn gặp lại</text>
-    <text x="260" y="196" text-anchor="middle" fill="#ffc94d" font-family="Dancing Script" font-size="54" font-weight="700">11A2 ♡</text>
-    <text x="260" y="250" text-anchor="middle" fill="#d9d0ff" font-family="Patrick Hand" font-size="22">02.11 → 06.12.2026</text>
-    <rect x="150" y="300" width="220" height="14" rx="4" fill="#6b431f"/>
-    <rect x="180" y="292" width="40" height="10" rx="3" fill="#fff"/><rect x="236" y="294" width="28" height="8" rx="3" fill="#ffc94d"/>
-    <g fill="#ff6f61"><circle cx="96" cy="350" r="10"/><circle cx="430" cy="372" r="7"/></g>
-    <g fill="#ffc94d"><path d="M470 26l6 14 15 2-11 10 3 15-13-8-13 8 3-15-11-10 15-2z"/></g>
-  </svg>
 </header>
 
 <section class="band" id="hanhtrinh">
@@ -179,13 +275,22 @@ footer{text-align:center;padding:26px 16px 40px;color:var(--soft);font-size:14px
   </div>
 </section>
 
+<section class="band albumband" id="album">
+  <div class="wrap">
+    <h2>Album kỉ niệm của 11A2</h2>
+    <p class="lead">Những tấm ảnh thầy cô giữ lại. Chạm vào một tấm để xem lớn, hoặc bấm “Trình chiếu” để cả lớp cùng xem lại từ đầu.</p>
+    <button id="playAll" style="margin-top:6px">Trình chiếu toàn bộ album</button>
+    <div id="albums"></div>
+  </div>
+</section>
+
 <section class="band letterband" id="thu">
   <div class="wrap">
     <h2 style="text-align:center">Lá thư thầy cô viết cho các em</h2>
     <div class="sheet reveal">
       <p>11A2 thân thương của thầy cô,</p>
       <p>Năm tuần trước, thầy cô chỉ là hai sinh viên thực tập đứng ở cửa lớp, tay hơi run, cố nhớ cho hết tên các em. Năm tuần sau, thầy cô đứng ở đây, và điều khó nhất lại là phải nói lời tạm biệt.</p>
-      <p>Cảm ơn các em vì hai ngày hội trại, hội chợ 10 và 11/11 thật đáng nhớ, vì đã kiên nhẫn với những tiết học, những giờ sinh hoạt đầu tiên còn vụng về của thầy cô, đã hăng hái giơ tay trong giờ Tin học, đã ồn ào một chút, nghịch một chút, nhưng luôn đáng yêu theo cách rất riêng của 11A2. Chính các em đã dạy thầy cô rằng làm giáo viên không chỉ là đứng trên bục giảng, mà là lắng nghe, là tin tưởng, là thương.</p>
+      <p>Cảm ơn các em vì những buổi tối cùng nhau cắt bìa, tô màu chuẩn bị hội trại, vì hội chợ ngày 10/11 và hội trại ngày 11/11 thật đáng nhớ, vì những bó hoa và nụ cười trong ngày 20/11, vì đã kiên nhẫn với những tiết học, những giờ sinh hoạt đầu tiên còn vụng về của thầy cô, đã hăng hái giơ tay trong giờ Tin học, đã ồn ào một chút, nghịch một chút, nhưng luôn đáng yêu theo cách rất riêng của 11A2. Chính các em đã dạy thầy cô rằng làm giáo viên không chỉ là đứng trên bục giảng, mà là lắng nghe, là tin tưởng, là thương.</p>
       <p>Thầy cô mong các em luôn giữ ánh mắt tò mò ấy, giữ tình đoàn kết ấy, và học thật chăm để mùa thi tới là mùa của những nụ cười. Có lúc sẽ mệt, có lúc sẽ nản — khi đó hãy nhớ rằng ở đâu đó vẫn có thầy Đức và cô Nhi luôn tin các em.</p>
       <p>Thầy cô không nói “tạm biệt” đâu. Thầy cô nói “hẹn gặp lại”.</p>
       <p class="sign">Thương các em thật nhiều,<br>cô Yến Nhi &amp; thầy Minh Đức</p>
@@ -201,36 +306,56 @@ footer{text-align:center;padding:26px 16px 40px;color:var(--soft);font-size:14px
   </div>
 </section>
 
-<section class="band jarband" id="hu">
+<section class="band jarband" id="tungem">
   <div class="wrap">
-    <h2>Hũ điều ước của 11A2</h2>
-    <p class="lead">Thầy cô đã gấp sẵn những ngôi sao giấy, mỗi ngôi sao là một lời chúc. Mời từng bạn lên chạm vào hũ để nhận ngôi sao của mình nhé.</p>
-    <div class="jarwrap">
-      <svg id="jar" viewBox="0 0 300 360" role="button" tabindex="0" aria-label="Chạm vào hũ để rút một lời chúc">
-        <rect x="95" y="20" width="110" height="34" rx="8" fill="#ff6f61"/>
-        <rect x="88" y="48" width="124" height="16" rx="6" fill="#c94b40"/>
-        <path d="M100 64h100c0 20 50 34 50 90v150c0 22-18 36-40 36H90c-22 0-40-14-40-36V154c0-56 50-70 50-90z" fill="#ffffff22" stroke="#ffffffaa" stroke-width="4"/>
-        <g id="stars"></g>
-        <path d="M70 150c0-30 20-44 36-52" stroke="#ffffff88" stroke-width="8" stroke-linecap="round" fill="none"/>
-        <rect x="95" y="190" width="110" height="60" rx="10" fill="#fffdf6"/>
-        <text x="150" y="218" text-anchor="middle" font-family="Dancing Script" font-size="26" font-weight="700" fill="#4b2fa8">Điều ước</text>
-        <text x="150" y="240" text-anchor="middle" font-family="Patrick Hand" font-size="17" fill="#ff6f61">của 11A2</text>
-      </svg>
-      <div>
-        <div class="wish" id="wish" aria-live="polite"><small>Ngôi sao đang chờ…</small>Chạm vào hũ để mở ngôi sao đầu tiên ✦</div>
-        <div class="jar-actions"><button id="draw">Rút một ngôi sao</button><span id="left"></span></div>
-      </div>
+    <h2>Gửi riêng từng em</h2>
+    <p class="lead">51 cái tên, 51 lời chúc thầy cô viết riêng. Mời từng bạn tìm và chạm vào tên mình để mở lá thư nhỏ nhé.</p>
+    <div class="nametools">
+      <input id="q" type="search" placeholder="Gõ tên em để tìm…" aria-label="Tìm tên">
+      <button id="rand">Mời một bạn bất kì</button>
+      <span id="seenCount"></span>
     </div>
+    <div class="names" id="names"></div>
   </div>
 </section>
+<div id="nm" role="dialog" aria-modal="true" aria-label="Lời chúc riêng" hidden>
+  <div class="nmcard">
+    <button class="nmx" id="nmClose" aria-label="Đóng">✕</button>
+    <p class="nmto">Gửi em</p>
+    <h3 id="nmName"></h3>
+    <p id="nmWish" class="nmwish"></p>
+    <p class="nmcommon">Cảm ơn em vì đã là một phần trong năm tuần đáng nhớ nhất của thầy cô ở 11A2.</p>
+    <p class="nmsign">Thương em,<br>cô Yến Nhi &amp; thầy Minh Đức</p>
+    <div class="nmnav"><button class="ghost" id="nmPrev">‹ Bạn trước</button><button id="nmNext">Bạn tiếp theo ›</button></div>
+  </div>
+</div>
 
 <section class="band bye" id="hengap">
   <div class="wrap">
+    <figure class="bigphoto" data-g="lop-sankhau-2"><img src="img/lop-sankhau-2.jpg" alt="Ảnh tập thể lớp 11A2" width="1500" height="1000" loading="lazy"><figcaption>Lớp 11A2 · Trường THPT Mỹ Hào · tháng 11/2026</figcaption></figure>
     <h2>Không phải tạm biệt,<br>mà là hẹn gặp lại</h2>
     <p class="lead">Dù sau này thầy cô đứng ở lớp học nào, 11A2 vẫn sẽ là lớp chủ nhiệm đầu tiên — lớp đã dạy thầy cô cách trở thành một người giáo viên.</p>
     <button id="hug">Gửi thầy cô một cái ôm ♡</button>
     <p class="hand" id="hugMsg" style="font-size:24px;color:var(--coral);min-height:40px;margin-top:18px"></p>
-    <p class="thanks">Thầy cô xin gửi lời cảm ơn chân thành đến cô Trần Thị Thu Hà – giáo viên chủ nhiệm đã tận tình hướng dẫn và luôn đồng hành cùng hai giáo viên thực tập trong suốt 5 tuần ở 11A2.</p>
+  </div>
+</section>
+
+<section class="band coha" id="coha">
+  <div class="wrap cohagrid">
+    <div class="cohaphotos">
+      <figure class="pola a" data-g="nhi-co-ha"><span class="tape" style="background:#ff9ecbcc"></span><img src="img/nhi-co-ha.jpg" alt="Cô Thu Hà và cô Yến Nhi" width="1500" height="1474" loading="lazy"><figcaption>cô Hà &amp; cô Nhi</figcaption></figure>
+      <figure class="pola b" data-g="duc-co-ha"><span class="tape" style="background:#7fd4ffcc"></span><img src="img/duc-co-ha.jpg" alt="Cô Thu Hà và thầy Minh Đức" width="1342" height="1500" loading="lazy"><figcaption>cô Hà &amp; thầy Đức</figcaption></figure>
+    </div>
+    <div class="cohaletter reveal">
+      <p class="kick">Lời tri ân</p>
+      <h2>Gửi cô Trần Thị Thu Hà</h2>
+      <p>Thưa cô, năm tuần ở 11A2 là năm tuần hai đứa em được cô dìu dắt từng bước — từ cách nhớ tên học sinh, cách điều hành một giờ sinh hoạt, đến cách lắng nghe và thương các em như cô vẫn làm mỗi ngày.</p>
+      <p>Cảm ơn cô đã tin tưởng giao lớp cho hai giáo viên thực tập còn nhiều bỡ ngỡ, đã kiên nhẫn góp ý, đã luôn ở phía sau mỗi lần chúng em lúng túng. Những gì cô dạy không có trong giáo trình nào, nhưng chúng em sẽ mang theo suốt chặng đường làm nghề.</p>
+      <p>Chúng em kính chúc cô luôn mạnh khỏe, hạnh phúc, luôn rạng rỡ như tà áo cam hôm 20/11, và mãi giữ ngọn lửa yêu nghề để tiếp tục thắp sáng cho thật nhiều thế hệ học trò Mỹ Hào.</p>
+      <p class="sign">Kính thư,<br>Yến Nhi &amp; Minh Đức</p>
+      <button id="flower">Gửi cô một bó hoa ✿</button>
+      <p class="hand" id="flowerMsg" style="font-size:22px;color:var(--coral);min-height:34px;margin:14px 0 0"></p>
+    </div>
   </div>
 </section>
 
@@ -238,11 +363,11 @@ footer{text-align:center;padding:26px 16px 40px;color:var(--soft);font-size:14px
 
 <script>
 {
-const $=s=>document.querySelector(s);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const weeks=[
  ["Tuần 1","02/11 – 08/11","Ngày đầu đứng trước lớp, thầy cô cố nhớ từng gương mặt, từng cái tên. Các em nhìn thầy cô tò mò, thầy cô nhìn các em hồi hộp. Thế là mình bắt đầu.","-1.2deg"],
- ["Tuần 2","09/11 – 15/11","Ngày 10 và 11/11 — hội trại và hội chợ! Cả lớp cùng dựng trại, cùng bày gian hàng, cùng mệt mà cùng cười. Từ hôm ấy, 11A2 không còn là “một lớp”, mà là một nhà.","1deg"],
- ["Tuần 3","16/11 – 22/11","Tuần của Ngày Nhà giáo Việt Nam và những tiết dạy đánh giá. Cảm ơn các em đã cùng thầy cô đi qua tuần đáng nhớ ấy.","-.6deg"],
+ ["Tuần 2","09/11 – 15/11","Những buổi tối ngồi kín sàn nhà cắt bìa, tô màu, thổi bóng — rồi hội chợ ngày 10/11 và hội trại ngày 11/11! Cả lớp cùng bày gian hàng, cùng dựng trại, cùng mệt mà cùng cười. Từ hôm ấy, 11A2 không còn là “một lớp”, mà là một nhà.","1deg"],
+ ["Tuần 3","16/11 – 22/11","Tuần của Lễ kỉ niệm 44 năm Ngày Nhà giáo Việt Nam, 65 năm thành lập trường và những tiết dạy đánh giá. Cảm ơn các em đã cùng thầy cô đi qua tuần đáng nhớ ấy.","-.6deg"],
  ["Tuần 4","23/11 – 29/11","Lớp mình quen nhau đến mức chỉ cần một ánh mắt là biết cả lớp đang nghĩ gì. Thầy cô bắt đầu sợ ngày cuối cùng.","1.4deg"],
  ["Tuần 5","30/11 – 06/12","Trang cuối của cuốn sổ. Thầy cô viết chậm hơn mọi khi, vì muốn giữ thêm từng phút được ở bên 11A2.","-1deg"]];
 $('#weeks').innerHTML=weeks.map((w,i)=>`<article class="page reveal" style="--r:${w[3]}"><span class="num">${i+1}</span><div class="wk">${w[0]}</div><div class="dt">${w[1]}</div><p>${w[2]}</p></article>`).join('');
@@ -251,34 +376,29 @@ const cards=[
  ["Tiếng “Chúng em chào thầy cô!”","mỗi sáng","Lời chào đồng thanh làm thầy cô quên hết mệt mỏi, kể cả những sáng dậy thật sớm để kịp giờ."],
  ["Những cánh tay giơ cao","trong giờ Tin học","Có bạn trả lời đúng, có bạn trả lời sai, nhưng ai cũng dám thử. Thầy cô quý điều đó nhất."],
  ["Giờ sinh hoạt lớp","cuối tuần","Lúc nghiêm túc, lúc rộn ràng, và lúc nào cũng thấy 11A2 thương nhau."],
- ["Hội trại &amp; hội chợ","10 – 11/11","Hai ngày cả lớp chung tay dựng trại, bày gian hàng. Thầy cô nhìn thấy một 11A2 đoàn kết, nhiệt tình và đáng yêu hơn bao giờ hết."],
+ ["Hội chợ &amp; hội trại","10/11 · 11/11","Hai ngày cả lớp chung tay: bày gian hàng hội chợ, rồi dựng trại. Thầy cô nhìn thấy một 11A2 đoàn kết, nhiệt tình và đáng yêu hơn bao giờ hết."],
  ["Những lần lớp “hơi ồn”","một chút thôi","Thầy cô từng phải nhắc các em trật tự, giờ lại sẽ nhớ chính sự ồn ào ấy."],
  ["Ánh mắt cả lớp","ngày chia tay","Điều thầy cô muốn giữ lại lâu nhất. Cảm ơn các em vì đã ở đây, hôm nay."]];
 $('#cards').innerHTML=cards.map(c=>`<button class="card reveal" aria-label="${c[0]}"><div class="in"><div class="f"><b>${c[0]}</b><small>${c[1]} · chạm để lật</small></div><div class="b">${c[2]}</div></div></button>`).join('');
 document.querySelectorAll('.card').forEach(c=>c.addEventListener('click',()=>c.classList.toggle('flip')));
 
-/* wish jar */
-const wishes=[
- ["Học tập","Chúc em học thật giỏi, mỗi bài kiểm tra là một lần em thấy mình tiến bộ."],
- ["Ước mơ","Chúc em tìm được điều mình thật sự yêu thích và dũng cảm theo đuổi nó."],
- ["Sức khỏe","Chúc em luôn khỏe mạnh, ngủ đủ giấc và ăn sáng đầy đủ trước khi đến lớp nhé!"],
- ["Tình bạn","Chúc em có những người bạn cùng lớp để cười, để khóc và để nhớ mãi về sau."],
- ["Tự tin","Chúc em tin vào chính mình — em giỏi hơn em nghĩ nhiều lắm."],
- ["Niềm vui","Chúc ngày nào đến trường em cũng có ít nhất một lý do để mỉm cười."],
- ["Gia đình","Chúc em luôn được yêu thương, và nhớ nói lời cảm ơn bố mẹ thật nhiều."],
- ["Kiên trì","Chúc em đủ kiên nhẫn với những bài khó — chậm một chút cũng không sao, miễn là không bỏ cuộc."],
- ["Tin học","Chúc em luôn tò mò với công nghệ và biết dùng nó thật thông minh, thật an toàn."],
- ["Tương lai","Chúc em hai năm nữa bước vào kì thi với tâm thế vững vàng nhất."],
- ["Tử tế","Chúc em luôn là một người tốt bụng — đó là điều đẹp nhất một người có thể có."],
- ["Lời nhắn riêng","Nếu một ngày em thấy mệt, hãy nhớ có thầy Đức và cô Nhi vẫn luôn tin em."],
- ["Đoàn kết","Chúc 11A2 mãi là một tập thể biết đứng cạnh nhau, dù vui hay buồn."],
- ["Bất ngờ","Chúc em được điểm 10 ở môn em sợ nhất. Thầy cô tin là có thể đấy!"],
- ["Hẹn gặp lại","Chúc em lớn lên thật bình an. Một ngày nào đó, hãy kể thầy cô nghe em đã đi xa thế nào nhé."]];
-let bag=[];const refill=()=>{bag=wishes.map((_,i)=>i).sort(()=>Math.random()-.5)};refill();
-const starCols=["#ffc94d","#ff6f61","#b9a2ff","#7fd4ff","#ffffff","#ff9ecb"];
-const drawStars=()=>{let h='';for(let i=0;i<bag.length;i++){const x=80+(i*47)%140,y=300-Math.floor(i/3)*24-(i%3)*6,c=starCols[i%6];h+=`<path transform="translate(${x} ${y}) rotate(${i*23}) scale(.9)" d="M0-12l3.5 7.6 8.3 1-6.1 5.7 1.6 8.2L0 6.4-7.3 10.5l1.6-8.2-6.1-5.7 8.3-1z" fill="${c}"/>`}$('#stars').innerHTML=h;$('#left').textContent=`Còn ${bag.length} ngôi sao trong hũ`};drawStars();
-const draw=()=>{if(!bag.length)refill();const w=wishes[bag.pop()];const el=$('#wish');el.classList.remove('pop');void el.offsetWidth;el.classList.add('pop');el.innerHTML=`<small>✦ ${w[0]}</small>${w[1]}`;const j=$('#jar');j.classList.remove('shake');void j.getBoundingClientRect();j.classList.add('shake');drawStars();burst(innerWidth/2,innerHeight/2,26,'star');};
-$('#draw').onclick=draw;$('#jar').onclick=draw;$('#jar').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();draw()}};
+/* per-student wishes */
+const HS=[["Lê Bảo An", "Tên em là “An” — thầy cô chúc em một đời bình an, ngày nào đến lớp cũng nhẹ nhõm và vui vẻ."], ["Nguyễn Trường An", "“Trường An” là an yên dài lâu. Chúc em vững vàng bước tiếp, chuyện gì khó rồi cũng hóa bình yên."], ["Hoàng Việt Anh", "Chúc Việt Anh luôn tự tin giơ tay, dám nghĩ dám làm, và tỏa sáng theo cách của riêng mình."], ["Lê Duy Anh", "Chúc Duy Anh giữ mãi sự bền bỉ — mỗi ngày tiến thêm một chút thôi, rồi em sẽ đi rất xa."], ["Nguyễn Đức Anh", "Chúc Đức Anh học giỏi, sống tử tế — chữ “Đức” trong tên em là điều quý nhất một người có thể mang theo."], ["Nguyễn Hoàng Anh", "Chúc Hoàng Anh luôn rạng rỡ như nắng sớm, mang thật nhiều năng lượng tích cực đến cho mọi người."], ["Nguyễn Ngọc Anh", "Chúc Ngọc Anh luôn được trân quý như một viên ngọc, và cũng biết trân quý chính mình thật nhiều."], ["Phạm Đức Anh", "Chúc Đức Anh khỏe mạnh, học tốt, và luôn có những người bạn tốt bên cạnh như các bạn 11A2."], ["Nguyễn Thiên Ân", "“Thiên Ân” là món quà của trời. Chúc em luôn biết ơn những điều nhỏ bé và nhận lại thật nhiều yêu thương."], ["Phạm Nguyễn Gia Bảo", "Chúc Gia Bảo mãi là “báu vật” của gia đình, học tập tiến bộ và ngày càng trưởng thành."], ["Đinh Thanh Bình", "Chúc Thanh Bình luôn giữ được sự thanh thản trong lòng — bài khó hay thi căng cũng bình tĩnh vượt qua."], ["Nguyễn Anh Dũng", "Chúc Anh Dũng luôn dũng cảm: dám hỏi khi chưa hiểu, dám thử khi chưa chắc, dám mơ thật lớn."], ["Phạm Hoàng Dũng", "Chúc Hoàng Dũng mạnh mẽ, bản lĩnh, và luôn là chỗ dựa vững vàng cho bạn bè."], ["Nguyễn Hoàng Kỳ Duyên", "Chúc Kỳ Duyên luôn tươi tắn, duyên dáng, và gặp thật nhiều “kỳ duyên” đẹp trên đường đời."], ["Phạm Thùy Dương", "Chúc Thùy Dương luôn tràn đầy sức sống như ánh dương, học hành suôn sẻ, ước mơ thành hiện thực."], ["Lê Văn Đạt", "Chúc Văn Đạt đặt mục tiêu nào là “đạt” mục tiêu đó — học hành thành đạt, sống thật vui."], ["Đỗ Anh Đức", "Chúc Anh Đức chăm ngoan, học giỏi, và mãi là một người bạn đáng tin cậy của cả lớp."], ["Đặng Bảo Hân", "“Hân” là hân hoan. Chúc em ngày nào cũng có chuyện vui để kể, và nụ cười không bao giờ tắt."], ["Nguyễn Thị Thu Hiền", "Chúc Thu Hiền luôn dịu dàng, hiền hậu và học tập thật tốt — mùa nào cũng là mùa của niềm vui."], ["Đào Phương Hoa", "Chúc Phương Hoa luôn tươi tắn như một bông hoa, và nở rộ đúng lúc theo cách của riêng em."], ["Vũ Minh Huy", "Chúc Minh Huy luôn sáng suốt, nhanh nhạy, và có một tương lai rực rỡ như chính cái tên của em."], ["Đỗ Thế Gia Hưng", "Chúc Gia Hưng học hành tấn tới, mỗi năm một vững vàng, mang thật nhiều niềm vui về cho gia đình."], ["Phạm Hải Hưng", "Chúc Hải Hưng có tâm hồn rộng như biển, ước mơ lớn như biển, và luôn hào hứng với mọi điều mới."], ["Lê Bảo Khánh", "“Khánh” là điều mừng. Chúc em gặp toàn chuyện vui, thi đâu đỗ đó, cười thật nhiều."], ["Bùi Thị Hà Linh", "Chúc Hà Linh luôn nhẹ nhàng, chăm chỉ, để mỗi cố gắng hôm nay đều thành quả ngọt ngày mai."], ["Chu Tuấn Linh", "Chúc Tuấn Linh luôn nhanh nhẹn, linh hoạt — gặp khó không nản, gặp vui chia sẻ cùng bạn bè."], ["Ngô Thùy Linh", "Chúc Thùy Linh giữ mãi sự trong trẻo, học hành tiến bộ và luôn được mọi người yêu quý."], ["Nguyễn Hà Linh", "Chúc Hà Linh luôn tự tin, tỏa sáng, và không bao giờ ngừng tò mò với thế giới xung quanh."], ["Nguyễn Khánh Linh", "Chúc Khánh Linh có một năm học thật nhiều điểm tốt, nhiều bạn tốt và thật nhiều kỉ niệm đẹp."], ["Phan Ngọc Linh", "Chúc Ngọc Linh luôn trân trọng bản thân như một viên ngọc quý, và ngày càng tỏa sáng."], ["Đặng Yến Lương", "Chúc Yến Lương luôn hiền lương, tốt bụng, và bay thật xa như cánh chim yến đến những chân trời mơ ước."], ["Bùi Ngọc Mai", "Chúc Ngọc Mai tươi thắm như hoa mai ngày Tết, mang mùa xuân đến cho những người xung quanh."], ["Ngô Sỹ Hoàng Minh", "Chúc Hoàng Minh luôn thông minh, sáng suốt, chọn đúng con đường và đi đến cùng."], ["Phạm Đức Nhật Minh", "Chúc Nhật Minh luôn rạng rỡ như mặt trời, học đâu chắc đó, làm gì cũng thành công."], ["Khúc Vũ Hồng Ngọc", "Chúc Hồng Ngọc rực rỡ và quý giá như chính tên em, luôn mạnh mẽ và yêu đời."], ["Nguyễn Khánh Ngọc", "Chúc Khánh Ngọc luôn vui vẻ, được yêu thương, mỗi ngày là một viên ngọc nhỏ trong chuỗi kỉ niệm."], ["Nguyễn Phạm Tuấn Ninh", "Chúc Tuấn Ninh vững vàng, an yên, học tập tiến bộ và luôn biết mình muốn đi về đâu."], ["Nguyễn Đình Phi", "Chúc Đình Phi bay thật cao, thật xa — đừng bao giờ ngại những chân trời mới."], ["Nguyễn Bích Phương", "Chúc Bích Phương luôn tươi xanh, hồn nhiên, và sớm tìm được phương hướng cho ước mơ của mình."], ["Nguyễn Xuân Quang", "Chúc Xuân Quang luôn sáng ngời như ánh xuân, mang ánh sáng tích cực đến mọi nơi em đi qua."], ["Vũ Mai Quỳnh", "Chúc Mai Quỳnh luôn dịu dàng, thanh tao như hoa quỳnh, và nở rộ trong thật nhiều hạnh phúc."], ["Nguyễn Ngọc Sơn", "Chúc Ngọc Sơn vững chãi như núi, kiên định với mục tiêu và vượt qua mọi thử thách."], ["Lý Đức Tâm", "Chúc Đức Tâm luôn giữ một trái tim ấm áp, sống có tâm và được mọi người tin yêu."], ["Nguyễn Quang Tấn", "Chúc Quang Tấn học hành tấn tới, mỗi ngày một tiến bộ, mỗi năm một trưởng thành."], ["Lê Kim Thành", "Chúc Kim Thành bền bỉ như vàng, chân thành với bạn bè, và thành công trên con đường mình chọn."], ["Nguyễn Tuấn Thành", "Chúc Tuấn Thành thực hiện thành công mọi dự định, học giỏi, sống vui và luôn tự tin."], ["Vũ Ngọc Như Thảo", "Chúc Như Thảo luôn hiếu thảo, dịu dàng, và có một thanh xuân thật nhiều màu sắc."], ["Nguyễn Vũ Hải Tiên", "Chúc Hải Tiên luôn giữ những ước mơ lấp lánh — rộng như biển và đẹp như chuyện cổ tích."], ["Trần Thanh Trúc", "Chúc Thanh Trúc ngay thẳng, kiên cường như cây trúc — gió nào cũng không làm em gục ngã."], ["Vũ Thanh Trúc", "Chúc Thanh Trúc luôn thanh tao, vững vàng, và có thật nhiều niềm vui bên các bạn 11A2."], ["Nguyễn Thị Hà Vy", "Chúc Hà Vy luôn đáng yêu, học tập thật tốt, và ngày nào cũng là một ngày đẹp."]];
+let seen=new Set();try{seen=new Set(JSON.parse(localStorage.getItem('11a2-seen')||'[]'))}catch(e){}
+const tcol=["#ffc94d","#ff9ecb","#b9a2ff","#7fd4ff","#ffb38a"];
+const renderNames=()=>{const q=($('#q').value||'').trim().toLowerCase();
+ $('#names').innerHTML=HS.map((h,i)=>({h,i})).filter(o=>!q||o.h[0].toLowerCase().includes(q)).map(({h,i})=>`<button class="tag${seen.has(i)?' seen':''}" data-i="${i}" style="--tc:${tcol[i%5]};--r:${((i*37)%7-3)*.6}deg"><span class="no">${i+1}</span>${h[0]}</button>`).join('')||'<p class="empty">Không tìm thấy tên này.</p>';
+ $('#seenCount').textContent=`${seen.size}/51 bạn đã mở thư`};
+let cur=0;
+const openName=i=>{cur=(i+51)%51;const[h,w]=HS[cur];$('#nmName').textContent=h;$('#nmWish').textContent=w;const m=$('#nm');m.hidden=false;const c=m.querySelector('.nmcard');c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop');
+ seen.add(cur);try{localStorage.setItem('11a2-seen',JSON.stringify([...seen]))}catch(e){}renderNames();burst(innerWidth/2,innerHeight*.35,40,'heart');$('#nmClose').focus()};
+$('#names').addEventListener('click',e=>{const t=e.target.closest('.tag');if(t)openName(+t.dataset.i)});
+$('#q').addEventListener('input',renderNames);
+$('#rand').onclick=()=>{const rest=HS.map((_,i)=>i).filter(i=>!seen.has(i));const pool=rest.length?rest:HS.map((_,i)=>i);openName(pool[Math.floor(Math.random()*pool.length)])};
+$('#nmClose').onclick=()=>{$('#nm').hidden=true};$('#nmNext').onclick=()=>openName(cur+1);$('#nmPrev').onclick=()=>openName(cur-1);
+$('#nm').addEventListener('click',e=>{if(e.target.id==='nm')$('#nm').hidden=true});
+addEventListener('keydown',e=>{if($('#nm').hidden)return;if(e.key==='Escape')$('#nm').hidden=true;if(e.key==='ArrowRight')openName(cur+1);if(e.key==='ArrowLeft')openName(cur-1)});
+renderNames();
 
 /* particles */
 const cv=$('#fx'),cx=cv.getContext('2d');let P=[];const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -301,12 +421,86 @@ const mel=[72,76,79,76,74,77,81,77,72,76,79,84,83,79,76,74, 71,74,77,74,72,76,79
 const bass=[48,48,53,53,48,48,55,55];
 function note(m,t,vol,dur){const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=440*2**((m-69)/12);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+dur+.05)}
 function tick(){const t=ac.currentTime+.05,m=mel[step%mel.length];if(m){note(m,t,.12,1.4);note(m+12,t,.025,.8)}if(step%4===0)note(bass[(step/4)%bass.length],t,.07,2.2);step++}
-function startMusic(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();if(!timer){timer=setInterval(tick,330);$('#music').classList.add('on')}}catch(e){}}
-function stopMusic(){clearInterval(timer);timer=null;$('#music').classList.remove('on')}
-$('#music').onclick=()=>timer?stopMusic():startMusic();
+let song=null;
+function startMusic(){if(song){clearInterval(timer);timer=null;song.play().then(()=>$('#music').classList.add('on')).catch(()=>{});return}
+ try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();if(!timer){timer=setInterval(tick,330);$('#music').classList.add('on')}}catch(e){}}
+function stopMusic(){if(song)song.pause();clearInterval(timer);timer=null;$('#music').classList.remove('on')}
+const playing=()=>song?!song.paused:!!timer;
+$('#music').onclick=()=>playing()?stopMusic():startMusic();
+/* remember chosen song in this browser (IndexedDB) */
+const DB=cb=>{try{const r=indexedDB.open('11a2-song',1);r.onupgradeneeded=()=>r.result.createObjectStore('s');r.onsuccess=()=>cb(r.result);r.onerror=()=>{}}catch(e){}};
+const saveSong=f=>DB(d=>{try{d.transaction('s','readwrite').objectStore('s').put({blob:f,name:f.name},'song')}catch(e){}});
+function useSong(blob,name,autoplay){const wasOn=playing();stopMusic();if(song&&song!==def)URL.revokeObjectURL(song.src);
+ song=new Audio(URL.createObjectURL(blob));song.loop=true;song.addEventListener('pause',()=>$('#music').classList.remove('on'));song.addEventListener('play',()=>$('#music').classList.add('on'));
+ $('#introSongLbl').textContent='♫ Nhạc nền: '+name+' (bấm để đổi)';
+ if(autoplay||wasOn)startMusic()}
+const pick=e=>{const f=e.target.files[0];if(!f)return;userSong=true;saveSong(f);useSong(f,f.name,!$('#intro').classList.contains('gone')?false:true)};
+$('#songFile2').addEventListener('change',pick);
+/* default theme song shipped next to the page (offline package) */
+let userSong=false;
+const def=new Audio();def.preload='auto';def.loop=true;
+def.addEventListener('canplay',()=>{if(userSong||song)return;song=def;song.addEventListener('pause',()=>$('#music').classList.remove('on'));song.addEventListener('play',()=>$('#music').classList.add('on'));$('#introSongLbl').textContent='♫ Nhạc nền: Cảm Ơn Người Đã Thức Cùng Tôi';if(timer){stopMusic();startMusic()}},{once:true});
+def.src='music/themesong.mp3';
+DB(d=>{try{const q=d.transaction('s').objectStore('s').get('song');q.onsuccess=()=>{if(q.result){userSong=true;useSong(q.result.blob,q.result.name,false)}}}catch(e){}});
+
 
 /* intro */
 $('#openBtn').onclick=()=>{$('#env').classList.add('open');startMusic();setTimeout(()=>{$('#intro').classList.add('gone');burst(innerWidth/2,innerHeight/2.5,60,'heart');countUp()},rm?50:2100)};
+
+/* album */
+const AL=[
+ ["Những buổi tối chuẩn bị","Ngồi bệt dưới sàn, bìa carton, màu vẽ, bóng bay và rất nhiều tiếng cười — những buổi tối cả lớp “thức cùng nhau”.",[
+  ["chuanbi-2","Cả lớp kín sàn nhà — cắt, dán, tô màu đến tối muộn",1500,1123],
+  ["chuanbi-1","Các bạn nam lên ý tưởng, đo đo cắt cắt từng tấm bìa",1500,1123],
+  ["chuanbi-3","Thổi bóng, dán giấy — ai cũng có một việc",1123,1500]]],
+ ["Hội chợ · 10/11","Gian hàng “Menu 11A2” — xiên que, bánh tráng trộn, bánh nướng, trà mát… và một hàng khách không ngớt.",[
+  ["hoi-cho-dong","Hội chợ đông vui, khách ghé gian hàng 11A2 nườm nượp",960,1280],
+  ["menu-11a2","Menu 11A2 — món nào cũng được chuẩn bị chỉn chu",1500,1000],
+  ["ban-hang","Bánh nướng vàng ruộm, trà xanh mát lạnh",1500,1000],
+  ["xien-que","Những khay xiên que đủ màu sắc",1500,1000]]],
+ ["Hội trại · 11/11","Trại “11A2 – K64 Vững Bước Tương Lai”, chào mừng 65 năm thành lập Trường THPT Mỹ Hào.",[
+  ["cong-trai","Cổng trại 11A2 – K64 “Vững Bước Tương Lai” đã hoàn thành",1284,963],
+  ["dung-trai","Những giờ cuối dựng trại, ai cũng tất bật",1123,1500],
+  ["mo-hinh","Mô hình trường Mỹ Hào bằng que kem, tỉ mỉ từng mái ngói",960,1280],
+  ["bang-k64","Tấm bảng K64 – A2: một trái tim đầy ảnh lớp",1000,1500],
+  ["goc-lich-su","Góc “Lịch sử thành lập THPT Mỹ Hào” trong trại",1500,1000],
+  ["cay-uoc","Cây điều ước với những lời nhắn gửi Mỹ Hào",1500,1000],
+  ["ba-thay-co-trai","Cô Thu Hà cùng hai giáo viên thực tập trước cổng trại",1276,956]]],
+ ["Ngày 20/11","Lễ kỉ niệm 44 năm Ngày Nhà giáo Việt Nam và 65 năm thành lập Trường THPT Mỹ Hào.",[
+  ["lop-sankhau-1","Cả 11A2 trên sân khấu, thả tim thật nhiều",1500,1000],
+  ["ba-thay-co","Cô Thu Hà cùng hai giáo viên thực tập",1474,1500],
+  ["duc-nhi-hoa","Những bó hoa đầu tiên trong đời đi dạy",1125,1500],
+  ["nhi-co-ha","Cô Thu Hà và cô Yến Nhi",1500,1474],
+  ["duc-co-ha","Cô Thu Hà và thầy Minh Đức",1342,1500]]],
+ ["Những ngày ở lớp","Giờ học, giờ chơi, và những lúc cả lớp chung một khung hình.",[
+  ["tiet-tin","Tiết Tin học: thảo luận nhóm, đồng hồ đếm ngược từng giây",1123,1500],
+  ["ca-lop","Cả lớp chung một khung hình, ai cũng rạng rỡ",1284,725],
+  ["tiet-hoc","Một tiết học ở 11A2, nhìn từ cuối lớp",1280,960],
+  ["gdqp","Giờ thực hành Giáo dục quốc phòng, chụp vội từ tầng trên",1123,1500]]],
+ ["Những khoảnh khắc thật riêng","Có những tấm ảnh nhỏ thôi, mà nhớ thật lâu.",[
+  ["nhi-hs-1","Cô Nhi và một cô học trò nhỏ của 11A2",1500,1000],
+  ["nhi-hs-2","…và kiểu ảnh “dễ thương” bắt buộc",973,1500]]]];
+const tapes=["#ffc94dcc","#ff9ecbcc","#b9a2ffcc","#7fd4ffcc"],rots=[-2.2,1.8,-1,2.4,-1.6,1.2];
+let k=0;
+$('#albums').innerHTML=AL.map(g=>`<div class="agroup"><h3 class="reveal">${g[0]}</h3><p class="sub">${g[1]}</p><div class="grid">${g[2].map(p=>`<figure class="pola reveal" data-g="${p[0]}" style="--r:${rots[k%6]}deg;--tc:${tapes[k++%4]}" tabindex="0" role="button" aria-label="Xem ảnh: ${p[1]}"><span class="tape"></span><img src="img/${p[0]}.jpg" alt="${p[1]}" width="${p[2]}" height="${p[3]}" loading="lazy"><figcaption>${p[1]}</figcaption></figure>`).join('')}</div></div>`).join('');
+$$('#albums .reveal').forEach(el=>io.observe(el));
+const LIST=[...AL.flatMap(g=>g[2].map(p=>[p[0],p[1]])),["lop-sankhau-2","Lớp 11A2 · Trường THPT Mỹ Hào · tháng 11/2026"]];
+let li=0,lt=null;
+const showLb=i=>{li=(i+LIST.length)%LIST.length;const[f,c]=LIST[li];const im=$('#lbImg');im.style.animation='none';void im.offsetWidth;im.style.animation='';im.src=`img/${f}.jpg`;im.alt=c;$('#lbCap').textContent=c;$('#lbCount').textContent=`${li+1} / ${LIST.length}`};
+const openLb=f=>{const i=LIST.findIndex(x=>x[0]===f);$('#lb').hidden=false;showLb(i<0?0:i);$('#lbClose').focus()};
+const stopPlay=()=>{clearInterval(lt);lt=null;$('#lbPlay').textContent='Tự chạy'};
+const play=()=>{if(lt)return stopPlay();lt=setInterval(()=>showLb(li+1),4200);$('#lbPlay').textContent='Tạm dừng'};
+const closeLb=()=>{$('#lb').hidden=true;stopPlay()};
+document.addEventListener('click',e=>{const f=e.target.closest('[data-g]');if(f)openLb(f.dataset.g)});
+document.addEventListener('keydown',e=>{if($('#lb').hidden){const f=e.target.closest&&e.target.closest('[data-g]');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openLb(f.dataset.g)}return}
+ if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')showLb(li+1);if(e.key==='ArrowLeft')showLb(li-1)});
+$('#lbClose').onclick=closeLb;$('#lbNext').onclick=()=>showLb(li+1);$('#lbPrev').onclick=()=>showLb(li-1);$('#lbPlay').onclick=play;
+$('#lb').addEventListener('click',e=>{if(e.target.id==='lb')closeLb()});
+$('#playAll').onclick=()=>{$('#lb').hidden=false;showLb(0);play();startMusic()};
+
+/* flowers for cô Hà */
+const fm=["Cô Hà đã nhận được bó hoa rồi ✿","Thêm một bó nữa từ cả lớp 11A2!","Cảm ơn cô vì tất cả!","Chúc cô luôn rạng rỡ!"];let fc=0;
+$('#flower').onclick=e=>{const r=e.currentTarget.getBoundingClientRect();burst(r.left+r.width/2,r.top,40,'heart');burst(r.left+r.width/2,r.top,20,'star');$('#flowerMsg').textContent=`${fm[fc%fm.length]} (${++fc} bó hoa)`};
 
 /* hug */
 const hugs=["Thầy cô nhận được rồi! Ấm áp lắm ♡","Thêm một cái ôm nữa từ 11A2!","Thầy cô sẽ giữ cái ôm này thật lâu.","11A2 là nhất!","Hẹn gặp lại các em nhé!"];let hc=0;
